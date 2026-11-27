@@ -1,3 +1,3 @@
-a,b=map(float,input().split())
-print(a*b)
-print(2*(a+b))
+for i in range (1,100):
+    if i%2!=0:
+        print(i)

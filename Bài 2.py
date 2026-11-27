@@ -1,3 +1,3 @@
-a=float(input())
-print(3.14*a**2)
-print(2*3.14*a)
+for i in range(1,100):
+    if i%2==0 and i%3==0:
+        print(i)

@@ -1,9 +1,9 @@
-a,b,c,d,m,n=map(int,input().split())
-if a/c==b/d!=m/n:
-    print("Phương trình vô nghiệm")
-elif a/c==b/d==m/n:
-    print("Phương trình vô số nghiệm")
+a,b=map(int,input().split())
+if a>=b:
+    for i in range(1,b+1):
+        if a%i==0 and b%i==0:
+            print(i)
 else:
-    y=((n*a/c)-m)/((a*d/c)-b)
-    x=(m-b*y)/a
-    print(x,y)
+    for i in range(1,a+1):
+        if a%i==0 and b%i==0:
+            print(i)

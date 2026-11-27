@@ -1,9 +1,6 @@
-a,b,c,d=map(float,input().split())
-min_value=a
-if b<min_value:
-    min_value=b
-if c<min_value:
-    min_value=c
-if d<min_value:
-    min_value=d
-print(min_value)
+a=int(input())
+b=0
+for i in range(1,a+1):
+    if a%i==0:
+        b+=1
+print(b)
