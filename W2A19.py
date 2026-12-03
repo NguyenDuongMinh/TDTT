@@ -1,0 +1,1 @@
+print("Monday\nTuesday\nWednester\nThursday\nFriday\nSaturday\nSunday")
